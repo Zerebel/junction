@@ -1,5 +1,26 @@
 # Changelog
 
+## [0.11.0](https://github.com/TheTobiGit/junction/compare/v0.10.0...v0.11.0) (2026-06-09)
+
+
+### Features
+
+* add developer isolated preview mode ([0015542](https://github.com/TheTobiGit/junction/commit/0015542ad110205d27d3e9c5437598ff198b6efe))
+* support routing and previewing local HTML files ([b31f4cc](https://github.com/TheTobiGit/junction/commit/b31f4ccd6343fdc91c3bd1595ddad6eceab73993))
+
+
+### Bug Fixes
+
+* address local file URL review feedback ([3901dfe](https://github.com/TheTobiGit/junction/commit/3901dfe36846f0e45e5aa9d19927e2542c9c8153))
+* address preview review feedback ([58a5211](https://github.com/TheTobiGit/junction/commit/58a5211d96dec3273972cd5514cf414c426eb130))
+* avoid hard-coded preview URL type index ([367b4c2](https://github.com/TheTobiGit/junction/commit/367b4c216f18b3ca11733ca2d2929e7bb99c7dda))
+* bypass URL transformation for file scheme URLs ([ba40b53](https://github.com/TheTobiGit/junction/commit/ba40b5325009269707639cd2256b3f6cef1bb377))
+* clarify file preview read access ([d77267f](https://github.com/TheTobiGit/junction/commit/d77267f9cb2ad2f707984693ef7a8e8b03679288))
+* decode file URL path for preview ([4b96ed7](https://github.com/TheTobiGit/junction/commit/4b96ed718d9d8a8dff66aee300a1d9a76a8a2ffb))
+* make menu bar app name dynamic using bundle attributes for preview mode ([b45a74a](https://github.com/TheTobiGit/junction/commit/b45a74aa977fab1feec9b3fb84bacee85c327b8f))
+* preserve file URL query during preview ([42828af](https://github.com/TheTobiGit/junction/commit/42828af179e75a42f95b9dee7751f1de38bd5c44))
+* resolve CLI socket for preview and bypass URL transformation for file URLs ([c5a1946](https://github.com/TheTobiGit/junction/commit/c5a19467485658dca42d1cd3a3540192282ebe3d))
+
 ## [0.10.0](https://github.com/TheTobiGit/junction/compare/v0.9.0...v0.10.0) (2026-05-27)
 
 
